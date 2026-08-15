@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buckley Building | Structural &amp; General Building — Edinburgh &amp; the Lothians</title>
+<meta name="description" content="Structural alterations, underpinning, foundations and groundworks in Edinburgh and the Lothians. Family-run, 5.0 from 13 reviews on Edinburgh Trusted Trader.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --concrete:#EDEAE4;
+  --panel:#E1DBCF;
+  --ink:#221F1B;
+  --ink-soft:#5C564C;
+  --charcoal:#1D1B18;
+  --steel:#46586A;
+  --steel-light:#7C93A6;
+  --earth:#6B4F30;
+  --rust:#B6431B;
+  --rust-deep:#8C3216;
+  --edge:rgba(34,31,27,.16);
+  --edge-soft:rgba(34,31,27,.09);
+  --edge-dark:rgba(237,234,228,.16);
+  --edge-dark-soft:rgba(237,234,228,.09);
+
+  --display:'Archivo',system-ui,sans-serif;
+  --body:'Public Sans',system-ui,-apple-system,sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
+
+  --wrap:1140px;
+  --gutter:clamp(20px,5vw,56px);
+}
+
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
+:is(section,main)[id]{scroll-margin-top:96px;}
+body{
+  margin:0;
+  background:var(--concrete);
+  color:var(--ink);
+  font-family:var(--body);
+  font-size:17px;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:clip;
+}
+img{max-width:100%;display:block;}
+a{color:inherit;}
+button{font:inherit;}
+:focus-visible{outline:2.5px solid var(--rust-deep);outline-offset:3px;}
+
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 var(--gutter);}
+
+.skip-link{position:absolute;left:12px;top:-60px;z-index:100;background:var(--ink);color:var(--concrete);padding:12px 18px;font-family:var(--mono);font-size:13px;text-decoration:none;transition:top .15s ease;}
+.skip-link:focus{top:12px;}
+
+/* demo disclosure */
+.demo-flag{background:var(--charcoal);color:var(--concrete);font-family:var(--mono);font-size:11px;letter-spacing:.03em;text-align:center;padding:9px 16px;line-height:1.5;}
+.demo-flag strong{color:#E3A07E;}
+
+.eyebrow{
+  font-family:var(--mono);
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:var(--rust-deep);
+  margin:0 0 16px;
+  display:flex;
+  align-items:center;
+  gap:9px;
+}
+.eyebrow::before{content:"";width:16px;height:2px;background:var(--rust);flex-shrink:0;}
+.eyebrow--light{color:#E3A07E;}
+.eyebrow--light::before{background:#E3A07E;}
+
+h1,h2,h3{font-family:var(--display);font-weight:900;letter-spacing:-.01em;line-height:1.04;margin:0;color:var(--ink);}
+.section--dark h1,.section--dark h2,.section--dark h3{color:var(--concrete);}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(237,234,228,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--edge);}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:72px;}
+.wordmark{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:17px;letter-spacing:.01em;text-decoration:none;color:var(--ink);white-space:nowrap;flex-shrink:1;min-width:0;overflow:hidden;text-overflow:ellipsis;}
+.wordmark .full{display:none;}
+.wordmark .short{display:inline;}
+.nav{display:none;gap:22px;list-style:none;margin:0;padding:0;}
+.nav a{font-size:14.5px;font-weight:600;text-decoration:none;color:var(--ink-soft);}
+.nav a:hover{color:var(--rust-deep);}
+.header-actions{display:flex;align-items:center;gap:8px;flex-shrink:0;}
+.tel-link{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid var(--edge);color:var(--ink);text-decoration:none;flex-shrink:0;}
+.tel-link svg{width:18px;height:18px;}
+.btn-header{white-space:nowrap;padding:12px 14px;font-size:14px;}
+.btn-header .full{display:none;}
+.btn-header .short{display:inline;}
+.nav-toggle{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid var(--edge);background:none;cursor:pointer;flex-shrink:0;}
+.nav-toggle svg{width:17px;height:17px;}
+@media(max-width:559px){
+  .tel-link{display:none;}
+}
+@media(min-width:560px){
+  .wordmark .full{display:inline;}
+  .wordmark .short{display:none;}
+  .btn-header .full{display:inline;}
+  .btn-header .short{display:none;}
+}
+@media(min-width:900px){
+  .nav{display:flex;}
+  .nav-toggle{display:none;}
+}
+.mobile-menu{display:none;flex-direction:column;gap:2px;padding:10px var(--gutter) 18px;border-bottom:1px solid var(--edge);background:var(--concrete);}
+.mobile-menu.is-open{display:flex;}
+.mobile-menu a{padding:12px 4px;font-size:15.5px;font-weight:600;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--edge-soft);}
+.mobile-menu a:last-child{border-bottom:none;}
+
+/* buttons — square corners throughout, no rounding */
+.btn{display:inline-flex;align-items:center;gap:8px;font-family:var(--body);font-weight:700;font-size:15px;padding:13px 24px;text-decoration:none;border:1.5px solid transparent;cursor:pointer;}
+.btn-primary{background:var(--rust);color:#fff;}
+.btn-primary:hover{background:var(--rust-deep);}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--ink);border-width:1.5px;}
+.btn-ghost:hover{background:rgba(34,31,27,.06);}
+.section--dark .btn-ghost{color:var(--concrete);border-color:var(--edge-dark);}
+.section--dark .btn-ghost:hover{background:rgba(237,234,228,.08);}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;}
+
+/* hero */
+.hero{padding:52px 0 0;overflow:hidden;}
+.hero-grid{display:grid;gap:36px;align-items:center;}
+.hero-copy p{font-size:18px;color:var(--ink-soft);max-width:50ch;margin:20px 0 28px;}
+.hero h1{font-size:clamp(30px,5vw,48px);max-width:15ch;text-transform:none;}
+@media(min-width:900px){
+  .hero-grid{grid-template-columns:1.05fr .95fr;}
+}
+
+/* signature device: the ground line — above ground / below ground, benchmarked */
+.groundline-stage{position:relative;aspect-ratio:5/4;background:linear-gradient(180deg,var(--panel) 0%,var(--panel) 46%,#D6CDBB 46%,#D6CDBB 100%);border:1px solid var(--edge);overflow:hidden;}
+.groundline-stage svg{position:absolute;inset:0;width:100%;height:100%;}
+.gl-structure{opacity:0;transform:translateY(-10px);}
+.groundline-stage.ready .gl-structure{animation:gl-rise .7s cubic-bezier(.2,.7,.2,1) forwards .15s;}
+.gl-footing{opacity:0;transform:translateY(10px);}
+.groundline-stage.ready .gl-footing{animation:gl-settle .7s cubic-bezier(.2,.7,.2,1) forwards .35s;}
+.gl-line{stroke-dasharray:340;stroke-dashoffset:340;}
+.groundline-stage.ready .gl-line{animation:gl-draw 1s cubic-bezier(.2,.7,.2,1) forwards .05s;}
+.gl-mark{opacity:0;transform:scale(.6);transform-origin:center;}
+.groundline-stage.ready .gl-mark{animation:gl-pop .4s cubic-bezier(.3,1.4,.4,1) forwards;}
+.groundline-stage.ready .gl-mark:nth-of-type(1){animation-delay:.75s;}
+.groundline-stage.ready .gl-mark:nth-of-type(2){animation-delay:.9s;}
+.groundline-stage.ready .gl-mark:nth-of-type(3){animation-delay:1.05s;}
+@keyframes gl-rise{to{opacity:1;transform:translateY(0);}}
+@keyframes gl-settle{to{opacity:1;transform:translateY(0);}}
+@keyframes gl-draw{to{stroke-dashoffset:0;}}
+@keyframes gl-pop{to{opacity:1;transform:scale(1);}}
+@media(prefers-reduced-motion:reduce){
+  .gl-structure,.gl-footing,.gl-mark{opacity:1!important;transform:none!important;animation:none!important;}
+  .gl-line{stroke-dashoffset:0!important;animation:none!important;}
+}
+.groundline-caption{position:absolute;left:14px;bottom:12px;font-family:var(--mono);font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-soft);background:rgba(237,234,228,.85);padding:5px 9px;}
+/* SVG fills as classes, not var()-in-presentation-attribute — belt and
+   braces for older Safari/WebKit custom-property support in SVG */
+.gl-text{fill:var(--ink-soft);}
+.gl-ink-fill{fill:var(--ink);}
+.gl-panel-fill{fill:var(--panel);}
+.gl-steel-stroke{stroke:var(--steel);}
+.gl-steel-fill{fill:var(--steel);}
+.gl-concrete-fill{fill:var(--concrete);}
+
+/* section rhythm */
+.section{padding:64px 0;}
+.section--dark{background:var(--charcoal);color:var(--concrete);}
+.section-head{max-width:64ch;margin-bottom:36px;}
+.section-head h2{font-size:clamp(26px,3.8vw,38px);text-transform:none;}
+.section-head p{font-size:16.5px;color:var(--ink-soft);margin-top:12px;}
+.section--dark .section-head p{color:rgba(237,234,228,.78);}
+
+/* trust — one dominant figure, not four equal cards; deliberately a
+   different grammar from the diagnosis rows and the FAQ list either
+   side of it, so three sections in a row don't read as the same
+   hairline-divided-list template repeated with new copy */
+.trust-wrap{display:flex;flex-direction:column;gap:0;}
+.trust-headline{display:flex;flex-wrap:wrap;align-items:flex-end;gap:20px 28px;margin:10px 0 26px;}
+.trust-figure{font-family:var(--display);font-weight:900;font-size:clamp(64px,11vw,128px);line-height:.86;color:#E3A07E;letter-spacing:-.02em;}
+.trust-figure-label{margin:0 0 8px;font-size:16px;color:rgba(237,234,228,.82);max-width:36ch;}
+.trust-support{display:flex;flex-wrap:wrap;gap:8px 16px;font-family:var(--mono);font-size:13px;letter-spacing:.02em;color:rgba(237,234,228,.75);border-top:1px solid var(--edge-dark);padding-top:20px;}
+.trust-support b{color:var(--concrete);font-weight:700;}
+.trust-sep{color:var(--steel-light);}
+
+/* diagnosis — the page's real structure: what you notice, above ground,
+   set against what's actually happening, below ground. this is not a
+   decorative device confined to the hero; it is the organising idea for
+   every service Buckley Building offers, because it's how they actually
+   work a job. */
+.diagnosis-intro{max-width:64ch;margin-bottom:8px;}
+.diag-list{margin-top:20px;}
+.diag-row{border-top:2px solid var(--steel);padding:32px 0;}
+.diag-row:last-child{border-bottom:2px solid var(--steel);}
+.diag-symptom{font-size:clamp(19px,2.6vw,23px);text-transform:none;margin-bottom:18px;}
+.diag-cols{display:grid;gap:1px;background:var(--edge);border:1px solid var(--edge);}
+@media(min-width:700px){.diag-cols{grid-template-columns:1fr 1fr;}}
+.diag-col{background:var(--concrete);padding:clamp(18px,3vw,26px);}
+.diag-col--below{background:#E6DFCE;}
+.diag-label{font-family:var(--mono);font-size:10.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin:0 0 8px;display:flex;align-items:center;gap:7px;}
+.diag-col .diag-label{color:var(--steel);}
+.diag-col--below .diag-label{color:var(--earth);}
+.diag-label::before{content:"";width:7px;height:7px;flex-shrink:0;}
+.diag-col .diag-label::before{background:var(--steel);}
+.diag-col--below .diag-label::before{background:var(--earth);}
+.diag-col p{margin:0;font-size:15.5px;color:var(--ink-soft);}
+.diag-tag{margin:16px 0 0;font-family:var(--mono);font-size:12.5px;color:rgba(237,234,228,.7);letter-spacing:.01em;}
+.diag-tag b{color:#E3A07E;font-weight:700;}
+.diag-note{display:flex;align-items:center;gap:10px;margin-top:32px;font-family:var(--mono);font-size:12.5px;letter-spacing:.03em;color:rgba(237,234,228,.72);}
+.diag-note svg{width:16px;height:16px;flex-shrink:0;color:var(--rust);}
+
+/* faq */
+.faq-list{display:flex;flex-direction:column;gap:1px;background:var(--edge);border:1px solid var(--edge);max-width:74ch;}
+.faq-item{background:var(--concrete);padding:22px clamp(20px,3vw,28px);position:relative;}
+.faq-item::before{content:"";position:absolute;top:0;left:0;width:3px;height:100%;background:var(--steel);}
+.faq-item h3{font-size:16.5px;font-weight:700;font-family:var(--body);text-transform:none;margin-bottom:8px;}
+.faq-item p{margin:0;font-size:15px;color:var(--ink-soft);}
+
+/* contact — phone only, no form */
+.contact-panel{background:var(--panel);border:1px solid var(--edge);padding:clamp(28px,5vw,48px);text-align:center;}
+.call-row{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin:26px 0 6px;}
+.call-card{display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--concrete);border:1px solid var(--edge);padding:20px 28px;text-decoration:none;color:var(--ink);min-width:220px;}
+.call-card:hover{border-color:var(--rust-deep);}
+.call-card b{font-family:var(--mono);font-size:21px;font-weight:700;}
+.call-card span{font-family:var(--mono);font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-soft);}
+.contact-panel > p{color:var(--ink-soft);font-size:16px;max-width:48ch;margin:0 auto;}
+.beat-row{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 10px;margin:22px 0 0;font-family:var(--mono);font-size:11.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-soft);}
+.beat-row span:not(.beat-sep){color:var(--ink);}
+.beat-sep{color:var(--steel);}
+
+/* footer */
+.site-footer{padding:38px 0 34px;border-top:1px solid var(--edge);}
+.footer-row{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;}
+.footer-row p{font-size:13px;color:var(--ink-soft);margin:0;}
+.footer-badge{font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-soft);}
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#top">Skip to content</a>
+<div class="demo-flag">Unpublished concept — <strong>not affiliated with or authorised by Buckley Building (UK) Limited.</strong> Rating cited is real and independently sourced — no review wording copied or invented.</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="wordmark"><span class="full">BUCKLEY BUILDING</span><span class="short">BUCKLEY</span></a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#diagnosis">How We Work</a>
+      <a href="#trust">Trust</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a class="tel-link" href="tel:+447939054638" aria-label="Call Buckley Building">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      </a>
+      <a class="btn btn-primary btn-header" href="tel:+447939054638"><span class="full">Call 07939 054638</span><span class="short">Call</span></a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
+    <a href="#diagnosis">How We Work</a>
+    <a href="#trust">Trust</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Structural &amp; General Building — Edinburgh &amp; the Lothians</p>
+        <h1>The work that holds everything else up.</h1>
+        <p>Buckley Building has been solving Edinburgh's structural problems — underpinning, foundations, alterations — for more than 20 years. Family-run, and rated 5.0 from 13 reviews on Edinburgh's Trusted Trader scheme.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="tel:+447939054638">Call about your project</a>
+          <a class="btn btn-ghost" href="#diagnosis">See how we work</a>
+        </div>
+      </div>
+      <div class="groundline-stage" id="glStage" aria-hidden="true">
+        <svg viewBox="0 0 400 320" fill="none">
+          <text x="20" y="20" class="gl-text" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="600" letter-spacing="1">ABOVE GROUND</text>
+          <g class="gl-structure">
+            <rect x="118" y="70" width="164" height="80" class="gl-ink-fill"/>
+            <polygon points="108,70 200,26 292,70" class="gl-ink-fill"/>
+            <rect x="190" y="100" width="20" height="50" class="gl-panel-fill"/>
+          </g>
+          <line x1="20" y1="150" x2="380" y2="150" stroke-width="2.5" class="gl-line gl-steel-stroke"/>
+          <text x="20" y="240" class="gl-text" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="600" letter-spacing="1">BELOW GROUND</text>
+          <g class="gl-footing">
+            <rect x="118" y="150" width="164" height="26" fill="#8A7B60"/>
+            <rect x="98" y="176" width="204" height="18" fill="#8A7B60" opacity=".8"/>
+          </g>
+          <g class="gl-mark">
+            <circle cx="70" cy="150" r="9" stroke-width="2" class="gl-concrete-fill gl-steel-stroke"/>
+            <text x="70" y="188" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="700" class="gl-steel-fill">5.0★</text>
+          </g>
+          <g class="gl-mark">
+            <circle cx="200" cy="150" r="9" stroke-width="2" class="gl-concrete-fill gl-steel-stroke"/>
+            <text x="200" y="188" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="700" class="gl-steel-fill">13 rev.</text>
+          </g>
+          <g class="gl-mark">
+            <circle cx="330" cy="150" r="9" stroke-width="2" class="gl-concrete-fill gl-steel-stroke"/>
+            <text x="330" y="188" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="700" class="gl-steel-fill">20+ yrs</text>
+          </g>
+        </svg>
+        <div class="groundline-caption">Concept graphic — not real site data</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--dark" id="diagnosis">
+    <div class="wrap">
+      <div class="section-head diagnosis-intro">
+        <p class="eyebrow eyebrow--light">How We Work</p>
+        <h2>We find out what's actually wrong before we quote you.</h2>
+        <p>Cracks, movement and damp rarely have one simple cause. What a homeowner notices above ground and what's actually happening below it are often two different things — this is what the diagnosis usually turns up, and what it leads to.</p>
+      </div>
+      <div class="diag-list">
+
+        <div class="diag-row">
+          <h3 class="diag-symptom">A crack that's opened up in a wall, or over a door or window</h3>
+          <div class="diag-cols">
+            <div class="diag-col">
+              <p class="diag-label">Above ground — what you notice</p>
+              <p>A crack running from a corner, or above a door or window frame, sometimes widening over time.</p>
+            </div>
+            <div class="diag-col diag-col--below">
+              <p class="diag-label">Below ground — what's often actually happening</p>
+              <p>The foundation underneath has moved — settlement, or a change in the ground conditions it's sitting on.</p>
+            </div>
+          </div>
+          <p class="diag-tag">What we do: <b>Structural alterations, underpinning &amp; foundation repair</b></p>
+        </div>
+
+        <div class="diag-row">
+          <h3 class="diag-symptom">A floor that's sloping, or doors that have stopped closing properly</h3>
+          <div class="diag-cols">
+            <div class="diag-col">
+              <p class="diag-label">Above ground — what you notice</p>
+              <p>A floor with a noticeable slope, or doors and windows that have started sticking or gapping.</p>
+            </div>
+            <div class="diag-col diag-col--below">
+              <p class="diag-label">Below ground — what's often actually happening</p>
+              <p>The foundation isn't carrying the load evenly any more, usually somewhere specific rather than the whole building.</p>
+            </div>
+          </div>
+          <p class="diag-tag">What we do: <b>Underpinning &amp; foundations</b></p>
+        </div>
+
+        <div class="diag-row">
+          <h3 class="diag-symptom">A damp patch that won't dry out, or a garage or outbuilding wall that's cracking</h3>
+          <div class="diag-cols">
+            <div class="diag-col">
+              <p class="diag-label">Above ground — what you notice</p>
+              <p>A patch that keeps coming back, or a garage or outbuilding wall that's bowing, cracking or staining.</p>
+            </div>
+            <div class="diag-col diag-col--below">
+              <p class="diag-label">Below ground — what's often actually happening</p>
+              <p>Very often drainage — water getting somewhere it shouldn't and undermining the structure around it.</p>
+            </div>
+          </div>
+          <p class="diag-tag">What we do: <b>Drainage diagnosis &amp; repair, structural repair</b></p>
+        </div>
+
+        <div class="diag-row">
+          <h3 class="diag-symptom">Wanting a wall gone, or a new room built</h3>
+          <div class="diag-cols">
+            <div class="diag-col">
+              <p class="diag-label">Above ground — what you'd like</p>
+              <p>A wall removed to open up a room, or a new extension, outbuilding or new-build space.</p>
+            </div>
+            <div class="diag-col diag-col--below">
+              <p class="diag-label">Below ground — what has to be worked out first</p>
+              <p>Whether the wall is load-bearing, and what needs to carry that load — and what the foundation underneath a new space needs to be.</p>
+            </div>
+          </div>
+          <p class="diag-tag">What we do: <b>Structural alterations, groundworks &amp; new-build foundations</b></p>
+        </div>
+
+      </div>
+      <p class="diag-note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+        A live build would carry real job photography alongside each of these — nothing on this concept page is a scraped or stock image.
+      </p>
+    </div>
+  </section>
+
+  <section class="section section--dark" id="trust">
+    <div class="wrap trust-wrap">
+      <p class="eyebrow eyebrow--light">Trust</p>
+      <div class="trust-headline">
+        <span class="trust-figure">5.0★</span>
+        <p class="trust-figure-label">Edinburgh Trusted Trader rating from 13 verified reviews. Trading Standards runs that scheme — Buckley Building doesn't.</p>
+      </div>
+      <div class="trust-support">
+        <span><b>13</b> reviews</span>
+        <span class="trust-sep">·</span>
+        <span><b>20+</b> years established</span>
+        <span class="trust-sep">·</span>
+        <span><b>2</b> directors, family-run</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Before You Call</p>
+        <h2>Common questions.</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>How much does structural work like this cost?</h3>
+          <p>It depends entirely on what's actually wrong — a cracked wall and full underpinning are very different jobs. You'll get a proper price once we've seen it, not a guess over the phone.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Will this need planning permission or a building warrant?</h3>
+          <p>Structural work often does. We'll tell you plainly what applies to your job before anything starts.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How disruptive is underpinning or foundation work?</h3>
+          <p>It varies by job and access. We'll walk you through what to expect before you commit to anything.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Is the first visit chargeable?</h3>
+          <p>We'll always tell you upfront if a site visit involves any cost, before we come out — no surprises on the invoice.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Do you cover my area?</h3>
+          <p>We work across Edinburgh and the Lothians. If you're just outside that, call and we'll let you know either way.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="contact-panel">
+        <p class="eyebrow" style="justify-content:center;">Get In Touch</p>
+        <h2>Talk to William or Kevin about your project.</h2>
+        <div class="call-row">
+          <a class="call-card" href="tel:+447939054638"><b>07939 054638</b><span>William — call or text</span></a>
+          <a class="call-card" href="tel:+447779162426"><b>07779 162426</b><span>Kevin — call or text</span></a>
+        </div>
+        <p>No forms, no call centre — you'll speak to one of the people doing the work. Either number reaches the business; William and Kevin are the two directors.</p>
+        <p class="beat-row"><span>Survey &amp; diagnose</span><span class="beat-sep">&rarr;</span><span>Plan the fix</span><span class="beat-sep">&rarr;</span><span>Build it properly</span><span class="beat-sep">&rarr;</span><span>Here after it's done</span></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <p>Buckley Building (UK) Limited — Structural &amp; general building, Edinburgh &amp; the Lothians.</p>
+    <p class="footer-badge">Concept by Longshore Studio</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var toggle=document.getElementById('navToggle');
+  var menu=document.getElementById('mobileMenu');
+  if(toggle&&menu){
+    toggle.addEventListener('click',function(){
+      var open=menu.classList.toggle('is-open');
+      toggle.setAttribute('aria-expanded',open?'true':'false');
+      toggle.setAttribute('aria-label',open?'Close menu':'Open menu');
+    });
+    menu.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click',function(){
+        menu.classList.remove('is-open');
+        toggle.setAttribute('aria-expanded','false');
+      });
+    });
+  }
+  var stage=document.getElementById('glStage');
+  if(stage){
+    requestAnimationFrame(function(){stage.classList.add('ready');});
+  }
+})();
+</script>
+
+</body>
+</html>
